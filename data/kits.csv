@@ -1,0 +1,9 @@
+kit_id,kit_name,tools,status
+K1,Basic A,Breadboard;Multimeter;DC Power Supply;Resistor Set;LED Set,available
+K2,Basic B,Breadboard;Multimeter;DC Power Supply;Resistor Set;LED Set;Capacitor Set,available
+K3,Analog,Breadboard;Multimeter;DC Power Supply;Resistor Set;Capacitor Set;Diode Set;Oscilloscope;Function Generator,available
+K4,Analog Advanced,Breadboard;Multimeter;DC Power Supply;Resistor Set;Capacitor Set;Diode Set;Oscilloscope;Function Generator;Transistor Set;Op-Amp IC,available
+K5,Digital,Breadboard;Multimeter;DC Power Supply;Resistor Set;LED Set;Logic Gate IC;Logic Probe,available
+K6,Digital Advanced,Breadboard;Multimeter;DC Power Supply;Resistor Set;Capacitor Set;LED Set;Logic Gate IC;Logic Probe;Flip-Flop IC;555 Timer IC;7-Segment Display,available
+K7,Microcontroller,Breadboard;Multimeter;Resistor Set;LED Set;Arduino;Sensor Set;Servo Motor,available
+K8,Signal Analysis,Breadboard;DC Power Supply;Oscilloscope;Function Generator;Logic Analyzer,maintenance

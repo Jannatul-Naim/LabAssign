@@ -1,0 +1,4 @@
+kit_id,kit_name,tools,status
+K1,Basic,Breadboard;Multimeter;DC Power Supply;Resistor Set,available
+K2,Analog,Breadboard;Multimeter;DC Power Supply;Resistor Set;Oscilloscope;Function Generator;Diode Set,available
+K3,Digital,Breadboard;DC Power Supply;Resistor Set;Logic Gate IC;LED Set,available

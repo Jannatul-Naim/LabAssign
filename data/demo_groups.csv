@@ -1,0 +1,6 @@
+group_id,experiment,required_tools,available_kit,time_slot
+G1,Ohm's Law,Breadboard;Multimeter;Resistor Set,ANY,Slot-1
+G2,Half-Wave Rectifier,Breadboard;Oscilloscope;Diode Set,ANY,Slot-1
+G3,Basic Logic Gates,Breadboard;Logic Gate IC;LED Set,ANY,Slot-1
+G4,Voltage Divider,Breadboard;Multimeter;Resistor Set,ANY,Slot-1
+G5,Half Adder,Breadboard;Logic Gate IC;LED Set,ANY,Slot-2

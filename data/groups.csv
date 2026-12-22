@@ -1,0 +1,25 @@
+group_id,experiment,required_tools,available_kit,time_slot
+G01,Ohm's Law,Breadboard;Multimeter;DC Power Supply;Resistor Set,ANY,Slot-1
+G02,Half-Wave Rectifier,Breadboard;Oscilloscope;Function Generator;Diode Set,ANY,Slot-1
+G03,BJT Amplifier,Breadboard;Oscilloscope;Function Generator;Transistor Set,ANY,Slot-1
+G04,Basic Logic Gates,Breadboard;DC Power Supply;Logic Gate IC;LED Set,ANY,Slot-1
+G05,LED Blinking,Breadboard;Arduino;LED Set;Resistor Set,ANY,Slot-1
+G06,D Flip-Flop,Breadboard;Flip-Flop IC;LED Set;DC Power Supply,ANY,Slot-1
+G07,Kirchhoff's Voltage Law,Breadboard;Multimeter;DC Power Supply;Resistor Set,K1;K2,Slot-2
+G08,RC Charging,Breadboard;Multimeter;DC Power Supply;Capacitor Set,ANY,Slot-2
+G09,Full-Wave Rectifier,Breadboard;Oscilloscope;Function Generator;Diode Set,ANY,Slot-2
+G10,Inverting Op-Amp,Breadboard;Oscilloscope;Function Generator;Op-Amp IC,ANY,Slot-2
+G11,Half Adder,Breadboard;Logic Gate IC;LED Set;DC Power Supply,K5;K6,Slot-2
+G12,Temperature Sensor,Breadboard;Arduino;Sensor Set,ANY,Slot-2
+G13,Servo Control,Breadboard;Arduino;Servo Motor,ANY,Slot-2
+G14,Voltage Divider,Breadboard;Multimeter;DC Power Supply;Resistor Set,ANY,Slot-3
+G15,LED I-V Curve,Breadboard;Multimeter;DC Power Supply;LED Set,ANY,Slot-3
+G16,Low-Pass Filter,Breadboard;Oscilloscope;Function Generator;Capacitor Set,ANY,Slot-3
+G17,Transistor Switch,Breadboard;Transistor Set;Oscilloscope;DC Power Supply,ANY,Slot-3
+G18,Astable 555 Timer,Breadboard;555 Timer IC;Capacitor Set;LED Set,ANY,Slot-3
+G19,Ultrasonic Distance,Breadboard;Arduino;Sensor Set,ANY,Slot-3
+G20,Kirchhoff's Current Law,Breadboard;Multimeter;DC Power Supply;Resistor Set,ANY,Slot-4
+G21,Zener Regulator,Breadboard;Diode Set;Multimeter;DC Power Supply,K3;K4,Slot-4
+G22,7-Segment Counter,Breadboard;7-Segment Display;Flip-Flop IC;DC Power Supply,ANY,Slot-4
+G23,Digital Bus Analysis,Breadboard;Logic Analyzer;DC Power Supply,ANY,Slot-4
+G24,FM Spectrum,Function Generator;Spectrum Analyzer,ANY,Slot-4
